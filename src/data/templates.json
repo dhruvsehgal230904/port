@@ -1,0 +1,74 @@
+[
+  {
+    "id": "biz-zenith-suite",
+    "category": "Business Templates",
+    "name": "Zenith Corporate Suite",
+    "description": "A refined multi-page business template optimized for trust, lead capture, and executive storytelling.",
+    "techStack": ["React", "TypeScript", "GSAP", "CMS"],
+    "previewLink": "https://example.com/business-zenith",
+    "thumbnail": "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "creative-atlas",
+    "category": "Creative Portfolios",
+    "name": "Atlas Studio Portfolio",
+    "description": "An editorial-style showcase for artists and studios with immersive project narratives.",
+    "techStack": ["Next.js", "Framer Motion", "MDX"],
+    "previewLink": "https://example.com/creative-atlas",
+    "thumbnail": "https://images.unsplash.com/photo-1523726491678-bf852e717f6a?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "cafe-savor",
+    "category": "Restaurant Templates",
+    "name": "Savor Café Experience",
+    "description": "A warm restaurant template with menu storytelling, reservation prompts, and visual rhythm.",
+    "techStack": ["React", "Tailwind", "Booking API"],
+    "previewLink": "https://example.com/cafe-savor",
+    "thumbnail": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "exp-orbit",
+    "category": "Experimental / Themed Work",
+    "name": "Orbit Narrative Build",
+    "description": "A themed storytelling concept blending animation and narrative interactions.",
+    "techStack": ["Phaser", "WebGL", "Custom Shader"],
+    "previewLink": "https://example.com/exp-orbit",
+    "thumbnail": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "shop-bloom",
+    "category": "E-commerce Templates",
+    "name": "Bloom Commerce",
+    "description": "A conversion-conscious commerce template with graceful product discovery and checkout flows.",
+    "techStack": ["Next.js", "Shopify", "Stripe"],
+    "previewLink": "https://example.com/shop-bloom",
+    "thumbnail": "https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "ai-nebula",
+    "category": "AI / Tech Projects",
+    "name": "Nebula AI Console",
+    "description": "A futuristic product shell for AI tools, model demos, and technical storytelling.",
+    "techStack": ["React", "Node.js", "LLM APIs"],
+    "previewLink": "https://example.com/ai-nebula",
+    "thumbnail": "https://images.unsplash.com/photo-1677442135136-760c813a6f4c?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "about-core",
+    "category": "About Me",
+    "name": "Dhruv Sehgal · Design Philosophy",
+    "description": "An introspective profile section describing process, principles, and cross-disciplinary strengths.",
+    "techStack": ["Storytelling", "UX Strategy", "Creative Direction"],
+    "previewLink": "https://example.com/about-dhruv",
+    "thumbnail": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "lighthouse-connect",
+    "category": "Contact / Work With Me",
+    "name": "Lighthouse Collaboration Portal",
+    "description": "A dedicated collaboration hub for project inquiries, roadmap alignment, and partnership requests.",
+    "techStack": ["React", "Forms", "Email Integration"],
+    "previewLink": "https://example.com/contact-lighthouse",
+    "thumbnail": "https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=900&q=80"
+  }
+]
